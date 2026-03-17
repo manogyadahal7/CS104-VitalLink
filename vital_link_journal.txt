@@ -2,7 +2,7 @@
   "patient": {
     "name": "Bilbo Baggins",
     "dob": "2890-09-22",
-    "mrn": "123456"
+    "mrn": "123 456"
   },
   "allergies": "None",
   "medications": "Herbal tea as needed for relaxation",
